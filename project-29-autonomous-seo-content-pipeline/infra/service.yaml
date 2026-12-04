@@ -1,0 +1,13 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: seo-content-pipeline
+spec:
+  template:
+    spec:
+      timeoutSeconds: 600
+      containers:
+        - image: gcr.io/YOUR_PROJECT_ID/seo-content-pipeline:latest
+          ports: [{containerPort: 8080}]
+          resources:
+            limits: {memory: 2Gi, cpu: '2'}

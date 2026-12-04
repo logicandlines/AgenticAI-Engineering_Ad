@@ -1,0 +1,57 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Clinical Decision Support System — AWS Lambda + API Gateway
+
+Globals:
+  Function:
+    Timeout: 60
+    MemorySize: 1024
+    Runtime: python3.11
+    Environment:
+      Variables:
+        AZURE_OPENAI_ENDPOINT:    !Sub "{{resolve:ssm:/cdss/azure_openai_endpoint}}"
+        AZURE_OPENAI_API_KEY:     !Sub "{{resolve:ssm:/cdss/azure_openai_api_key}}"
+        AZURE_OPENAI_DEPLOYMENT:  gpt-4o
+        AZURE_OPENAI_API_VERSION: "2024-02-01"
+        PINECONE_API_KEY:         !Sub "{{resolve:ssm:/cdss/pinecone_api_key}}"
+        PINECONE_INDEX:           clinical-guidelines
+        LANGCHAIN_TRACING_V2:     "true"
+        LANGCHAIN_API_KEY:        !Sub "{{resolve:ssm:/cdss/langsmith_api_key}}"
+        LANGCHAIN_PROJECT:        project-27-clinical-decision-support
+        WANDB_API_KEY:            !Sub "{{resolve:ssm:/cdss/wandb_api_key}}"
+        WANDB_PROJECT:            clinical-decision-support
+
+Resources:
+  CDSSFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: clinical-decision-support
+      CodeUri: .
+      Handler: app.api.handler
+      Description: LangGraph CDSS agent — RAG + drug interaction checking + guardrails
+      Events:
+        AnalyzeApi:
+          Type: Api
+          Properties:
+            Path: /analyze
+            Method: post
+        IngestApi:
+          Type: Api
+          Properties:
+            Path: /ingest
+            Method: post
+        HealthApi:
+          Type: Api
+          Properties:
+            Path: /health
+            Method: get
+      Policies:
+        - AWSLambdaBasicExecutionRole
+
+Outputs:
+  ApiEndpoint:
+    Description: API Gateway endpoint URL
+    Value: !Sub "https://${ServerlessRestApi}.execute-api.${AWS::Region}.amazonaws.com/Prod/"
+  FunctionArn:
+    Description: Lambda Function ARN
+    Value: !GetAtt CDSSFunction.Arn

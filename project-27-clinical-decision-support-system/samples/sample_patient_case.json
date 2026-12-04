@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "CASE-001",
+    "symptoms": "Chest pain radiating to the left arm and jaw. Diaphoresis. Shortness of breath. Onset 45 minutes ago. Pain 8/10 severity, crushing in character.",
+    "patient_history": "72-year-old male. Known ischaemic heart disease. Previous NSTEMI 3 years ago. Hypertension, hypercholesterolaemia. 40 pack-year smoking history, quit 5 years ago.",
+    "current_medications": ["Aspirin 75mg", "Atorvastatin 40mg", "Ramipril 5mg", "Bisoprolol 2.5mg"]
+  },
+  {
+    "case_id": "CASE-002",
+    "symptoms": "Polyuria, polydipsia, fatigue, blurred vision for the past 3 weeks. Unintentional weight loss of 5kg. Occasional nausea. No fever.",
+    "patient_history": "45-year-old female. BMI 31. Family history of type 2 diabetes (mother, sibling). No known chronic conditions. No regular medications.",
+    "current_medications": []
+  },
+  {
+    "case_id": "CASE-003",
+    "symptoms": "Severe headache 10/10 described as worst headache of life, sudden onset. Neck stiffness. Photophobia. Mild confusion. Vomiting once. No fever.",
+    "patient_history": "38-year-old male. No significant past medical history. Non-smoker. Occasional alcohol use. No current medications. No recent trauma.",
+    "current_medications": ["Ibuprofen 400mg (self-administered for headache 2 hours ago)"]
+  }
+]

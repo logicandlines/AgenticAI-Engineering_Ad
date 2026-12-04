@@ -1,0 +1,5 @@
+{"transaction_id":"TXN-100001","timestamp":"2024-03-15T14:22:00","amount":29.99,"merchant":"Starbucks","merchant_country":"US","hour_of_day":14,"is_weekend":0,"transactions_last_hour":1,"avg_transaction_amount":35.50,"label":0}
+{"transaction_id":"TXN-100002","timestamp":"2024-03-15T02:17:00","amount":4299.99,"merchant":"Unknown Merchant","merchant_country":"NG","hour_of_day":2,"is_weekend":0,"transactions_last_hour":8,"avg_transaction_amount":35.50,"label":1}
+{"transaction_id":"TXN-100003","timestamp":"2024-03-15T09:45:00","amount":12.50,"merchant":"McDonald's","merchant_country":"US","hour_of_day":9,"is_weekend":0,"transactions_last_hour":0,"avg_transaction_amount":22.00,"label":0}
+{"transaction_id":"TXN-100004","timestamp":"2024-03-15T03:33:00","amount":3150.00,"merchant":"Offshore Gaming","merchant_country":"RU","hour_of_day":3,"is_weekend":1,"transactions_last_hour":12,"avg_transaction_amount":22.00,"label":1}
+{"transaction_id":"TXN-100005","timestamp":"2024-03-15T11:15:00","amount":89.99,"merchant":"Amazon","merchant_country":"US","hour_of_day":11,"is_weekend":0,"transactions_last_hour":2,"avg_transaction_amount":45.00,"label":0}

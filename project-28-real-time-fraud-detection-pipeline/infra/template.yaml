@@ -1,0 +1,43 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Real-Time Fraud Detection Pipeline
+
+Resources:
+  FraudDetectionFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Sub "${AWS::AccountId}.dkr.ecr.${AWS::Region}.amazonaws.com/fraud-detector:latest"
+      Timeout: 30
+      MemorySize: 1024
+      Environment:
+        Variables:
+          FRAUD_THRESHOLD: "0.75"
+          DYNAMODB_ALERTS_TABLE: !Ref AlertsTable
+          AWS_REGION: !Ref AWS::Region
+      Events:
+        KinesisStream:
+          Type: Kinesis
+          Properties:
+            Stream: !GetAtt TransactionStream.Arn
+            StartingPosition: LATEST
+            BatchSize: 100
+            MaximumBatchingWindowInSeconds: 1
+
+  TransactionStream:
+    Type: AWS::Kinesis::Stream
+    Properties:
+      Name: fraud-transactions
+      ShardCount: 2
+
+  AlertsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: fraud-alerts
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: transaction_id
+          AttributeType: S
+      KeySchema:
+        - AttributeName: transaction_id
+          KeyType: HASH

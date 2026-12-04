@@ -1,0 +1,79 @@
+CLINICAL GUIDELINE: Acute Chest Pain Assessment Protocol
+Source: National Institute for Cardiovascular Medicine (Fictional — Educational Use Only)
+Version: 2024.1
+
+SCOPE
+This guideline applies to adult patients presenting with acute chest pain in emergency and primary care settings. It provides a systematic approach to risk stratification, initial investigation, and disposition.
+
+INITIAL ASSESSMENT (0–10 minutes)
+All patients with acute chest pain must receive immediate assessment including: full vital signs (BP both arms, HR, SpO2, RR, temperature), 12-lead ECG within 10 minutes of arrival, IV access establishment, and continuous cardiac monitoring. A brief targeted history should assess: character (crushing/pressure = higher ACS risk), radiation (left arm, jaw, back), associated symptoms (diaphoresis, nausea, dyspnoea), onset (sudden = higher dissection/PE/SAH risk), severity (0–10 scale), and modifying factors (relief with nitrates suggests ACS).
+
+DIFFERENTIAL DIAGNOSES TO CONSIDER
+High acuity: STEMI, NSTEMI/UA, Type A aortic dissection, pulmonary embolism, tension pneumothorax, oesophageal rupture. Moderate acuity: Pericarditis, myocarditis, stable angina, pneumothorax, pleuritis. Lower acuity: GORD, musculoskeletal, anxiety/panic.
+
+INVESTIGATIONS
+Mandatory: 12-lead ECG, high-sensitivity troponin I or T at 0h and 3h (or 0h and 1h if validated rapid protocol), chest X-ray, FBC, U&E, CRP, D-dimer (if PE suspected), BNP/NT-proBNP (if heart failure suspected). Consider: CT pulmonary angiography (if PE suspected, Wells score ≥4), CT aortography (if dissection suspected — tearing pain, unequal BP, wide mediastinum), echocardiography (urgent if STEMI, haemodynamic instability).
+
+STEMI PATHWAY
+ST elevation ≥1mm in ≥2 contiguous limb leads or ≥2mm in ≥2 contiguous chest leads, or new LBBB: activate cardiac catheterisation lab immediately. Target door-to-balloon time <90 minutes. Give aspirin 300mg loading dose, P2Y12 inhibitor (prasugrel or ticagrelor per local protocol), anticoagulation (UFH or bivalirudin per protocol). Morphine only if required for pain — evidence suggests possible harm in ACS (delays absorption of oral antiplatelet agents).
+
+RISK STRATIFICATION (NSTEMI/UA)
+Use GRACE 2.0 score. High risk (GRACE >140): PCI within 24 hours. Intermediate risk (GRACE 109–140): PCI within 72 hours. Low risk (GRACE <109): consider early discharge with outpatient stress testing if troponins negative and ECG non-diagnostic.
+
+HUMAN REVIEW: All chest pain cases with positive troponin, ECG changes, haemodynamic instability, or GRACE score >109 require consultant cardiology review before discharge disposition.
+
+---
+
+CLINICAL GUIDELINE: Hypertension — Initial Diagnosis and Management
+Source: National Hypertension Society (Fictional — Educational Use Only)
+Version: 2024.2
+
+DEFINITION AND CLASSIFICATION
+Stage 1 hypertension: Clinic BP 140/90 – 159/99 mmHg (or ABPM/HBPM ≥135/85). Stage 2 hypertension: Clinic BP ≥160/100 mmHg (or ABPM/HBPM ≥150/95). Hypertensive urgency: BP >180/120 without end-organ damage. Hypertensive emergency: BP >180/120 WITH end-organ damage (encephalopathy, AKI, LVF, aortic dissection, eclampsia).
+
+INITIAL WORKUP
+History: duration, symptoms (headache, visual changes, chest pain, dyspnoea), secondary causes (OSA, renal, endocrine), medications, family history, cardiovascular risk factors. Examination: fundoscopy (papilloedema = emergency), BP both arms (>20mmHg difference = consider dissection/coarctation), cardiac exam, renal bruits. Investigations: U&E (AKI, hypokalaemia = hyperaldosteronism), eGFR, urinalysis (proteinuria, haematuria = renal cause), fasting glucose, lipid profile, 12-lead ECG (LVH), urinary ACR.
+
+FIRST-LINE TREATMENT BY AGE AND ETHNICITY
+Age <55 years, non-Black: ACE inhibitor (e.g., ramipril 2.5mg OD — titrate to 10mg OD) or ARB. Age ≥55 years OR Black patients of African/Caribbean origin: calcium channel blocker (e.g., amlodipine 5mg OD — titrate to 10mg OD). If additional BP lowering required: add calcium channel blocker + ACE inhibitor/ARB. Third-line: add thiazide-like diuretic (indapamide 1.5mg SR). Resistant hypertension (≥3 drugs): check compliance, secondary causes, consider aldosterone:renin ratio, refer to specialist.
+
+TARGET BP
+General target: <140/90 clinic BP (<135/85 ABPM). Age ≥80 or frail: consider <150/90 to avoid symptomatic hypotension. Diabetes: <130/80. CKD with proteinuria: <130/80.
+
+LIFESTYLE ADVICE (All Patients)
+DASH diet, reduce sodium <2g/day, alcohol ≤14 units/week (≤2 units/day), aerobic exercise ≥150 minutes/week, weight reduction (target BMI 20–25), smoking cessation.
+
+MONITORING
+Recheck BP 4 weeks after starting or changing treatment. Once at target: 6-monthly. Annual bloods (U&E, eGFR, lipids, glucose). Refer urgently: suspected secondary hypertension, resistant hypertension, hypertensive emergency, pregnancy.
+
+HUMAN REVIEW: New hypertension diagnosis in a patient <30 years, resistant hypertension, or suspected secondary cause requires consultant nephrology or endocrinology review.
+
+---
+
+CLINICAL GUIDELINE: Type 2 Diabetes — Initial Workup and First-Line Management
+Source: National Diabetes Association (Fictional — Educational Use Only)
+Version: 2024.3
+
+DIAGNOSTIC CRITERIA
+Diagnosis of Type 2 Diabetes Mellitus (T2DM) requires ONE of the following (confirmed on a separate day if asymptomatic):
+- Fasting plasma glucose (FPG) ≥7.0 mmol/L (≥126 mg/dL)
+- 2-hour plasma glucose ≥11.1 mmol/L (≥200 mg/dL) during 75g OGTT
+- Random plasma glucose ≥11.1 mmol/L with symptoms of hyperglycaemia
+- HbA1c ≥48 mmol/mol (≥6.5%) — NOT valid if haemoglobinopathy, pregnancy, or acute illness
+
+INITIAL ASSESSMENT AT DIAGNOSIS
+Full history: symptoms duration, polyuria, polydipsia, weight loss, fatigue, blurred vision, infections, family history, cardiovascular risk factors, medications. Examination: weight, BMI, BP, peripheral pulses, foot examination (neuropathy, vasculopathy), fundoscopy (diabetic retinopathy). Baseline investigations: HbA1c, FPG, lipid profile, U&E, eGFR, LFTs, urinary ACR, urine dipstick, 12-lead ECG, foot risk assessment.
+
+FIRST-LINE PHARMACOLOGICAL MANAGEMENT
+All patients: Metformin 500mg OD with food (titrate weekly to 1g BD or 850mg TDS). Titrate to maximum tolerated dose. Check eGFR before starting — contraindicated if eGFR <30, withhold if <45 during illness/contrast. If HbA1c remains above target (individualised — typically 48–58 mmol/mol): add SGLT-2 inhibitor (empagliflozin, dapagliflozin) — preferred if established ASCVD, heart failure, or CKD; OR GLP-1 RA (semaglutide, liraglutide) — preferred if obesity or weight loss priority; OR DPP-4 inhibitor (sitagliptin) — if tolerability concerns.
+
+LIFESTYLE MODIFICATION (Essential — All Patients)
+Structured diabetes education programme, Mediterranean or low-carbohydrate diet, physical activity ≥150 minutes/week moderate intensity, weight loss target ≥5% body weight (10–15% preferred), smoking cessation, alcohol ≤14 units/week.
+
+MONITORING SCHEDULE
+HbA1c every 3 months until stable, then 6-monthly. Annual review: HbA1c, BMI, BP, cholesterol, eGFR, urinary ACR, foot examination, retinal screening, medication reconciliation. Complications surveillance: nephropathy, retinopathy, neuropathy, cardiovascular disease.
+
+HYPOGLYCAEMIA RISK
+Low risk with metformin monotherapy. Higher risk if adding sulphonylureas or insulin. Educate all patients on recognition and management. Advise not to drive if BG <5.0 mmol/L.
+
+HUMAN REVIEW: HbA1c >86 mmol/mol at diagnosis, suspected Type 1 / LADA, eGFR <45, suspected secondary diabetes, or failure of dual oral therapy requires diabetologist review.
