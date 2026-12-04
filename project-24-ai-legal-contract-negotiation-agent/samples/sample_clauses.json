@@ -1,0 +1,12 @@
+[
+  {"number":1,"title":"Payment Terms",
+   "text":"Payment shall be made within 30 days of invoice date. Late payments accrue interest at 2% per month."},
+  {"number":2,"title":"Intellectual Property",
+   "text":"All work product created under this agreement shall be the exclusive property of the Client."},
+  {"number":3,"title":"Limitation of Liability",
+   "text":"Neither party shall be liable for indirect, consequential, or punitive damages arising from this agreement."},
+  {"number":4,"title":"Termination",
+   "text":"Either party may terminate this agreement with 30 days written notice. Termination for cause requires 10 days notice with opportunity to cure."},
+  {"number":5,"title":"Governing Law",
+   "text":"This agreement shall be governed by the laws of England and Wales."}
+]

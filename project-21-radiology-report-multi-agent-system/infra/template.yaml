@@ -1,0 +1,40 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Radiology Report Multi-Agent System
+
+Globals:
+  Function:
+    Timeout: 300
+    MemorySize: 1024
+    Environment:
+      Variables:
+        OPENAI_API_KEY: !Ref OpenAIKey
+        LANGCHAIN_TRACING_V2: "true"
+        LANGCHAIN_API_KEY: !Ref LangSmithKey
+        LANGCHAIN_PROJECT: project-21-radiology
+
+Parameters:
+  OpenAIKey:
+    Type: String
+    NoEcho: true
+  LangSmithKey:
+    Type: String
+    NoEcho: true
+
+Resources:
+  RadiologyReportFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Sub "${AWS::AccountId}.dkr.ecr.${AWS::Region}.amazonaws.com/radiology-agent:latest"
+      Events:
+        ApiEvent:
+          Type: Api
+          Properties:
+            Path: /generate-report
+            Method: post
+        HealthEvent:
+          Type: Api
+          Properties:
+            Path: /health
+            Method: get

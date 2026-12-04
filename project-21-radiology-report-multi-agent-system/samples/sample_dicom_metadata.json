@@ -1,0 +1,18 @@
+{
+  "patient_id": "PT-2024-001",
+  "patient_age": "58Y",
+  "patient_sex": "M",
+  "modality": "CT",
+  "body_part_examined": "CHEST",
+  "study_description": "CT CHEST WITH CONTRAST",
+  "acquisition_date": "2024-03-15",
+  "institution_name": "Acme General Hospital",
+  "referring_physician": "Dr. Smith",
+  "clinical_indication": "Shortness of breath, query pulmonary embolism. D-dimer elevated.",
+  "contrast_agent": "Omnipaque 350",
+  "slice_thickness_mm": 1.25,
+  "kvp": 120,
+  "scan_quality": "good",
+  "scan_findings": "Filling defect identified in the right main pulmonary artery extending into the right lower lobe branches. No pleural effusion. No pneumothorax. Heart size normal. Mediastinum unremarkable.",
+  "comparison": "No prior imaging available"
+}

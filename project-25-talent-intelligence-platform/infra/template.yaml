@@ -1,0 +1,27 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Talent Intelligence Platform
+
+Resources:
+  TalentApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: !Sub "${AWS::AccountId}.dkr.ecr.${AWS::Region}.amazonaws.com/talent-platform:latest"
+      Timeout: 60
+      MemorySize: 512
+      Environment:
+        Variables:
+          OPENAI_API_KEY: !Ref OpenAIKey
+          LANGCHAIN_TRACING_V2: "true"
+      Events:
+        ScoreApi:
+          Type: Api
+          Properties:
+            Path: /score-candidate
+            Method: post
+
+Parameters:
+  OpenAIKey:
+    Type: String
+    NoEcho: true

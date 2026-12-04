@@ -1,0 +1,5 @@
+{"resume_text":"Senior data engineer with 7 years experience. Skills: Python, Spark, AWS, Airflow, dbt, SQL. Led migration of monolithic ETL to microservices, reducing runtime by 70%.","outcome":"hired","label":1}
+{"resume_text":"Recent graduate with 6 months internship experience. Skills: Excel, basic Python. Completed online course in data analysis.","outcome":"rejected","label":0}
+{"resume_text":"Data scientist with 4 years at fintech company. Skills: Python, Machine Learning, SQL, TensorFlow, A/B testing. Delivered fraud detection model saving $2M annually.","outcome":"hired","label":1}
+{"resume_text":"Career changer from retail. 1 year of self-taught Python. No professional data experience. Completed 3 Udemy courses.","outcome":"rejected","label":0}
+{"resume_text":"ML engineer with 5 years experience. Skills: PyTorch, Kubernetes, MLflow, Python, Docker. Built production ML platform serving 10M users.","outcome":"hired","label":1}

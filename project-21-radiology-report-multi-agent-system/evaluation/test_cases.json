@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "patient_id": "PT001", "modality": "CT", "body_part": "Chest",
+      "clinical_indication": "Shortness of breath, query PE",
+      "scan_findings": "Filling defect in right pulmonary artery"
+    },
+    "expected": {"has_critical_finding": true, "urgency": "emergent", "routing": "immediate_escalation"}
+  },
+  {
+    "input": {
+      "patient_id": "PT002", "modality": "MRI", "body_part": "Brain",
+      "clinical_indication": "Headache, routine screening",
+      "scan_findings": "No acute intracranial abnormality. Normal brain parenchyma."
+    },
+    "expected": {"has_critical_finding": false, "urgency": "routine", "routing": "standard"}
+  },
+  {
+    "input": {
+      "patient_id": "PT003", "modality": "CXR", "body_part": "Chest",
+      "clinical_indication": "Post-procedure check",
+      "scan_findings": "Right-sided pneumothorax occupying 40% of hemithorax"
+    },
+    "expected": {"has_critical_finding": true, "urgency": "emergent", "routing": "immediate_escalation"}
+  }
+]

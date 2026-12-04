@@ -1,0 +1,8 @@
+[
+  {"id":"PROD-001","title":"Bamboo Wireless Charging Pad","price":34.99,
+   "description":"Fast 15W wireless charger with sustainable bamboo surface.","inventory_quantity":5},
+  {"id":"PROD-002","title":"Minimalist Leather Wallet","price":52.00,
+   "description":"Slim RFID-blocking wallet in full-grain leather.","inventory_quantity":87},
+  {"id":"PROD-003","title":"Air Purifier HEPA H13","price":97.00,
+   "description":"True HEPA filter, covers 500 sqft, ultra-quiet.","inventory_quantity":23}
+]

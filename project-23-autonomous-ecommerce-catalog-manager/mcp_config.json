@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "catalog-tools": {
+      "command": "python",
+      "args": ["-m", "app.tools"],
+      "env": {
+        "SHOPIFY_STORE_URL": "${SHOPIFY_STORE_URL}",
+        "SHOPIFY_ACCESS_TOKEN": "${SHOPIFY_ACCESS_TOKEN}"
+      },
+      "description": "E-commerce catalog management tools",
+      "tools": [
+        "scrape_competitor_price",
+        "rewrite_product_listing",
+        "update_inventory",
+        "trigger_promotion"
+      ]
+    }
+  },
+  "note": "MCP config used by Claude Desktop and compatible clients. For standalone use, tools are loaded directly in agent.py."
+}
